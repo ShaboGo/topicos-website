@@ -300,7 +300,8 @@
       <a href="terms.html">Terms of Service</a>
       <a href="mailto:kontakt@topicos.app">Contact</a>
     </div>
-    <p>&copy; 2025 Topicos. All rights reserved.</p>
+    <p>&copy; 2025–<span class="copy-year">2026</span> Topicos. All rights reserved.</p>
+    <script>document.querySelectorAll(".copy-year").forEach(function (el) { el.textContent = new Date().getFullYear(); });</script>
   </footer>
 </body>
 </html>
