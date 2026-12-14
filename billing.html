@@ -695,7 +695,8 @@
 
       if (tier === 'free') {
         return [
-          'Alla samarbetsfunktioner',
+          'Chatt, samtal, checklistor och beställning',
+          'Gäster gratis',
           `${flatGb} GB lagring för hela teamet`,
           `Upp till ${callMax} min röstsamtal/mån`,
           `${cfg.historyDays} dagars meddelandehistorik`,
@@ -703,11 +704,12 @@
       }
       // bas
       return [
-        'Alla samarbetsfunktioner',
+        'Allt i Free',
+        'Schema och tidrapport',
+        'Digital kvalitetskontroll',
         `${perSeatGb} GB lagring per plats`,
         'Obegränsade röstsamtal',
         'Obegränsad meddelandehistorik',
-        'Tidsrapportering <span class="beta-badge">Beta</span>',
       ];
     }
 

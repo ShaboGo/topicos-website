@@ -626,9 +626,8 @@ body {
   height: 2.25rem;
 }
 
-/* Dämpad markering för funktioner som inte är färdigtestade. em-baserad storlek
-   så den följer föräldern (rubrik i funktionskortet, listrad i prisplanen). */
-/* "Pro" efter en funktion som ingår i Pro: samma form som Beta, i appens grönt. */
+/* "Pro" efter en funktion som ingår i Pro: en liten pill i appens grönt. em-baserad
+   storlek så den följer föräldern (rubriken i funktionskortet). */
 .pro-badge {
   display: inline-block;
   vertical-align: middle;
@@ -648,21 +647,6 @@ body {
   text-align: center;
   color: var(--text-light);
   font-size: 1rem;
-}
-
-.beta-badge {
-  display: inline-block;
-  vertical-align: middle;
-  margin-left: 0.35em;
-  padding: 0.15em 0.5em;
-  border: 1px solid var(--border);
-  border-radius: 50px;
-  background: var(--bg-light);
-  color: var(--text-light);
-  font-size: 0.65em;
-  font-weight: 700;
-  letter-spacing: 0.03em;
-  text-transform: uppercase;
 }
 
 .discount-badge {
