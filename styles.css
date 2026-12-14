@@ -312,23 +312,6 @@ body {
   box-shadow: 0 12px 28px rgba(0,0,0,0.18);
 }
 
-/* App Showcase — ligger efter priserna, som avslutande bild före CTA-bandet. */
-.showcase {
-  background: var(--white);
-  padding: 0 2rem;
-  text-align: center;
-}
-
-/* Bilden står direkt på CTA-bandet: block (ingen baslinjelucka under en
-   inline-bild) och raka nederhörn. */
-.showcase-img {
-  display: block;
-  width: 60%;
-  height: auto;
-  margin: 0 auto;
-  border-radius: 20px 20px 0 0;
-}
-
 /* Features Section */
 /* Funktionsbandet har ingen egen rubrik utan fortsätter direkt under hero-
    texten, på samma vita bakgrund. scroll-margin så att Funktioner-länken i
@@ -359,88 +342,19 @@ body {
   margin-bottom: 1.5rem;
 }
 
-.feature-shot img,
-.feature-shot video {
+.feature-shot img {
   display: block;
   height: 420px;
   width: auto;
 }
 
-.feature-shot img,
-.feature-video {
+.feature-shot img {
   filter: drop-shadow(0 12px 24px rgba(0,0,0,0.12));
   transition: transform 0.3s;
 }
 
-.feature-card:hover .feature-shot img,
-.feature-card:hover .feature-video {
+.feature-card:hover .feature-shot img {
   transform: translateY(-4px);
-}
-
-/* Funktionsvideo: samma mått och skugga som skärmbilderna. Videon är vanlig
-   MP4 med vit bakgrund; telefonens form klipps ut med postern som mask (den
-   har genomskinlig bakgrund). Genomskinlig video visade en vit ruta på
-   iPhone. Masken står helt i style-attributet på <video> så att den inte
-   kan hamna ur fas med en cachad stilmall. Skuggan ligger på omslaget,
-   eftersom masken annars klipper bort den. Knappen ligger i telefonens
-   nedre hörn. */
-.feature-video {
-  position: relative;
-}
-
-/* Postern som eget lager ovanpå videon tills första bildrutan är ritad
-   (skriptet sätter .is-started). */
-.feature-video-poster {
-  position: absolute;
-  inset: 0;
-  background: no-repeat 0 0 / 100% 100%;
-  pointer-events: none;
-}
-
-.feature-video.is-started .feature-video-poster {
-  display: none;
-}
-
-.feature-video-toggle {
-  position: absolute;
-  right: -6px;
-  bottom: -6px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 36px;
-  height: 36px;
-  padding: 0;
-  border: 1px solid var(--border);
-  border-radius: 50%;
-  background: var(--white);
-  color: var(--text-dark);
-  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
-  cursor: pointer;
-  transition: color 0.2s, border-color 0.2s;
-}
-
-.feature-video-toggle[hidden] {
-  display: none;
-}
-
-.feature-video-toggle:hover {
-  color: var(--primary-color);
-  border-color: var(--primary-color);
-}
-
-.feature-video-toggle svg {
-  width: 16px;
-  height: 16px;
-}
-
-.feature-video-toggle .icon-play,
-.feature-video-toggle.is-paused .icon-pause {
-  display: none;
-}
-
-.feature-video-toggle.is-paused .icon-play {
-  display: block;
 }
 
 .feature-card h3 {
@@ -573,8 +487,7 @@ body {
     display: none;
   }
 
-  .feature-shot img,
-  .feature-shot video {
+  .feature-shot img {
     height: 400px;
   }
 }
@@ -715,6 +628,28 @@ body {
 
 /* Dämpad markering för funktioner som inte är färdigtestade. em-baserad storlek
    så den följer föräldern (rubrik i funktionskortet, listrad i prisplanen). */
+/* "Pro" efter en funktion som ingår i Pro: samma form som Beta, i appens grönt. */
+.pro-badge {
+  display: inline-block;
+  vertical-align: middle;
+  margin-left: 0.35em;
+  padding: 0.15em 0.5em;
+  border-radius: 50px;
+  background: #E3F2F0;
+  color: var(--primary-darker);
+  font-size: 0.65em;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+/* Raden under funktionskorten med det som inte fått ett eget kort. */
+.features-more {
+  margin-top: 2.5rem;
+  text-align: center;
+  color: var(--text-light);
+  font-size: 1rem;
+}
+
 .beta-badge {
   display: inline-block;
   vertical-align: middle;
@@ -1053,15 +988,6 @@ body {
 
   .features {
     padding: 0 1.5rem 4rem;
-  }
-
-  .showcase {
-    padding: 0 1rem;
-  }
-
-  .showcase-img {
-    width: 100%;
-    border-radius: 14px 14px 0 0;
   }
 
   .cta-band h2 {
